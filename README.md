@@ -31,7 +31,7 @@ cp .env.template .env
 
 Next, go to the [Keys panel](https://dashboard.plaid.com/developers/keys) of the Plaid Dashboard, and copy over the **Client ID** and **Secret** values into your `.env` file.
 
-Finally, go to the [Plaid Dashboard](https://dashboard.plaid.com/) and on the left-hand side, click on **Layer -> Layer Template Editor** to create a new template. If you don't see this option, talk to your Account Manager or the [Sales team](https://plaid.com/contact) to have Layer activated for your account.
+Finally, go to the [Plaid Dashboard](https://dashboard.plaid.com/) and on the left-hand side, click on **Layer -> Layer Template Editor** to create a new template.
 
 - Feel free to select whatever values you'd like in the Basic Setup panel.
 - In the Eligibility panel, leave "Attempt to collect user identity" checked. If you wish to use Extended Autofill, set "Collect financial accounts" to **optional**. Leave "Plaid products" set to its default value.
