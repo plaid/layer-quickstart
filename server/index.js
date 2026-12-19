@@ -1,5 +1,6 @@
 // import dotenv and express
 import dotenv from "dotenv";
+import { PlaidError } from "plaid";
 import express from "express";
 
 // Load environment variables
@@ -38,7 +39,7 @@ await Promise.all(
  */
 const errorHandler = function (err, req, res, next) {
   console.error(`Your error:`);
-  if (err.body != null) {
+  if (err instanceof PlaidError && typeof err.body === "object" && err.body !== null) {
     res.status(500).send(err.body);
     console.error(err.body);
   } else {
