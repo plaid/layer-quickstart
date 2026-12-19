@@ -38,9 +38,9 @@ await Promise.all(
  */
 const errorHandler = function (err, req, res, next) {
   console.error(`Your error:`);
-  if (err.response?.data != null) {
-    res.status(500).send(err.response.data);
-    console.error(err.response.data);
+  if (err.body != null) {
+    res.status(500).send(err.body);
+    console.error(err.body);
   } else {
     res.status(500).send({
       error_code: "OTHER_ERROR",

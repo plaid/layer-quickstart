@@ -12,13 +12,13 @@ router.post("/create_session_token", async (req, res, next) => {
   try {
     const { clientUserId } = req.body;
 
-    const response = await plaidClient.sessionTokenCreate({
+    const response = await plaidClient.session.createToken({
       template_id: LAYER_TEMPLATE_ID,
       user: { client_user_id: clientUserId },
     });
 
-    console.log("Session token response:", response.data);
-    const linkToken = response.data.link?.link_token;
+    console.log("Session token response:", response);
+    const linkToken = response.link?.link_token;
     if (!linkToken) {
       throw new Error("Session token response did not include a link token");
     }
@@ -35,18 +35,18 @@ router.post("/create_session_token", async (req, res, next) => {
 router.post("/fetch_account_session_info", async (req, res, next) => {
   try {
     const { publicToken } = req.body;
-    const userAccountResponse = await plaidClient.userAccountSessionGet({
+    const userAccountResponse = await plaidClient.user.account.getSession({
       public_token: publicToken,
     });
-    console.log("Account session token response:", userAccountResponse.data);
-    const accessToken = userAccountResponse.data.items[0]?.access_token;
+    console.log("Account session token response:", userAccountResponse);
+    const accessToken = userAccountResponse.items[0]?.access_token;
     let bankName = "";
     let accountObjects = [];
     if (accessToken) {
       ({ bankName, accountObjects } = await fetchBanksAndAccounts(accessToken));
     }
     res.json({
-      identity: userAccountResponse.data.identity,
+      identity: userAccountResponse.identity,
       bankName,
       accountObjects,
     });
@@ -57,13 +57,13 @@ router.post("/fetch_account_session_info", async (req, res, next) => {
 });
 
 const fetchBanksAndAccounts = async function (accessToken) {
-  const accountsResponse = await plaidClient.accountsGet({
+  const accountsResponse = await plaidClient.accounts.get({
     access_token: accessToken,
   });
-  const bankName = accountsResponse.data.item.institution_name;
+  const bankName = accountsResponse.item.institution_name;
 
   // Look at all the accounts that might be associated with the item
-  const accounts = accountsResponse.data.accounts;
+  const accounts = accountsResponse.accounts;
   const accountObjects = accounts.map((account) => {
     return {
       acctName: account.name,
