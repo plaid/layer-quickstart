@@ -74,13 +74,17 @@ To see Layer in action:
 
 To see Extended Autofill in action:
 
-- After clicking the **Create new account** button, enter a phone number outside Plaid's 415-555-**** test range that you haven't used in Link before.
-  - Finishing the flow creates a Sandbox profile for that number, so it will be eligible for Layer the next time. To repeat this test with the same number, use 515-555-0017, which has no address, with a template that requires address.
+- After clicking the **Create new account** button, enter a phone number outside Plaid's 415-555-**** and 515-555-**** test ranges that your team hasn't used in Link before.
+  - Finishing the flow creates a Sandbox profile for that number, so it will be eligible for Layer the next time.
 - Enter any birthday, such as 01/18/1975. In Sandbox, every date of birth is eligible for Extended Autofill.
 - Complete the Layer process, by entering the SMS code (123456) and agreeing to share your information
   - If you do not see Layer appear here, make sure you set "Collect financial accounts" to **optional** in the Layer Template Editor.
 - When you're done, the server will make a call to Plaid and retrieve the user's identity information.
   - You will not receive any connected financial institutions. This is typical for Extended Autofill.
+
+To repeat the Extended Autofill test with the same number, set your template to require address, then enter 515-555-0017 instead. That test profile has no address, so it's never eligible for Layer.
+
+To see the fallback sign-up form, follow the Extended Autofill steps with "Collect financial accounts" set to **required**. Link reports `LAYER_AUTOFILL_NOT_AVAILABLE`, and the app shows its own sign-up form. You can also close Layer at any point.
 
 # How does it work?
 
