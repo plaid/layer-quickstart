@@ -107,12 +107,12 @@ const Home: React.FC = () => {
           setDebugInfo(
             `Layer's Eligibility API has determined this user is eligible for ${
               usingEARef.current ? "Extended Autofill" : "Layer"
-            }, so Link is displaying the Layer UI. Make sure to enter 123456 for the SMS code!\n\nOpen your JavaScript console to see other Link events that are getting triggered.`
+            }, so Link is displaying the Layer UI. Make sure to enter 123456 for the SMS code!\n\nTo see the fallback sign-up form instead, close Layer without finishing.\n\nOpen your JavaScript console to see other Link events that are getting triggered.`
           );
         }
       } else if (eventName === "VERIFY_PHONE") {
         setDebugInfo(
-          `Our app is not set up to receive webhooks, but if it were, we would be receiving a LAYER_AUTHENTICATION_PASSED webhook right about now because the user has verified their phone number.`
+          `Our app is not set up to receive webhooks, but if it were, we would be receiving a LAYER_AUTHENTICATION_PASSED webhook right about now because the user has verified their phone number.\n\nTo see the fallback sign-up form instead, close Layer without finishing.`
         );
       } else if (eventName === "LAYER_NOT_AVAILABLE") {
         usingEARef.current = true;
@@ -155,12 +155,12 @@ const Home: React.FC = () => {
         break;
       case FlowState.PHONE_INPUT:
         setDebugInfo(
-          "Enter 415-555-0011 to simulate a phone number that is already in Plaid's system (and eligible for Layer), or 415-555-0000 for a phone number that isn't."
+          "Enter 415-555-0011 to simulate a phone number that is already in Plaid's system (and eligible for Layer). For a number that isn't, enter one your team hasn't used in Link before, outside the 415-555 and 515-555 test ranges. Finishing the flow makes that number eligible for Layer next time."
         );
         break;
       case FlowState.BIRTHDAY_INPUT:
         setDebugInfo(
-          "Layer's Eligibility API has determined this user is not eligible for Layer, but if you'd like, you can ask the user for their date of birth to see if they're eligible for Extended Autofill. Enter 01/18/1975 to simulate a birthday that is eligible for Extended Autofill, and any other date otherwise."
+          "Layer's Eligibility API has determined this user is not eligible for Layer, but if you'd like, you can ask the user for their date of birth to see if they're eligible for Extended Autofill. In Sandbox, any date of birth works, such as 01/18/1975, as long as your template sets \"Collect financial accounts\" to Optional. If it's set to Required, you'll get LAYER_AUTOFILL_NOT_AVAILABLE instead."
         );
         break;
       case FlowState.MANUAL_FORM:
