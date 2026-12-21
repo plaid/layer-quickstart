@@ -155,12 +155,12 @@ const Home: React.FC = () => {
         break;
       case FlowState.PHONE_INPUT:
         setDebugInfo(
-          "Enter 415-555-0011 to simulate a phone number that is already in Plaid's system (and eligible for Layer), or 415-555-0000 for a phone number that isn't."
+          "Enter 415-555-0011 to simulate a phone number that is already in Plaid's system (and eligible for Layer), or a number outside the 415-555 and 515-555 test ranges that you haven't used in Link before for one that isn't."
         );
         break;
       case FlowState.BIRTHDAY_INPUT:
         setDebugInfo(
-          "Layer's Eligibility API has determined this user is not eligible for Layer, but if you'd like, you can ask the user for their date of birth to see if they're eligible for Extended Autofill. Enter 01/18/1975 to simulate a birthday that is eligible for Extended Autofill, and any other date otherwise."
+          "Layer's Eligibility API has determined this user is not eligible for Layer, but if you'd like, you can ask the user for their date of birth to see if they're eligible for Extended Autofill. In Sandbox, any date of birth is eligible for Extended Autofill, such as 01/18/1975. To see the fallback sign-up form instead, close Layer without finishing."
         );
         break;
       case FlowState.MANUAL_FORM:
