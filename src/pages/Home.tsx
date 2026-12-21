@@ -112,7 +112,7 @@ const Home: React.FC = () => {
         }
       } else if (eventName === "VERIFY_PHONE") {
         setDebugInfo(
-          `Our app is not set up to receive webhooks, but if it were, we would be receiving a LAYER_AUTHENTICATION_PASSED webhook right about now because the user has verified their phone number.`
+          `Our app is not set up to receive webhooks, but if it were, we would be receiving a LAYER_AUTHENTICATION_PASSED webhook right about now because the user has verified their phone number.\n\nTo see the fallback sign-up form instead, close Layer without finishing.`
         );
       } else if (eventName === "LAYER_NOT_AVAILABLE") {
         usingEARef.current = true;
@@ -155,7 +155,7 @@ const Home: React.FC = () => {
         break;
       case FlowState.PHONE_INPUT:
         setDebugInfo(
-          "Enter 415-555-0011 to simulate a phone number that is already in Plaid's system (and eligible for Layer). For a number that isn't, enter one your team hasn't used in Link before, outside the 415-555 and 515-555 test ranges."
+          "Enter 415-555-0011 to simulate a phone number that is already in Plaid's system (and eligible for Layer). For a number that isn't, enter one your team hasn't used in Link before, outside the 415-555 and 515-555 test ranges. Finishing the flow makes that number eligible for Layer next time."
         );
         break;
       case FlowState.BIRTHDAY_INPUT:

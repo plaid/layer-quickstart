@@ -82,7 +82,7 @@ To see Extended Autofill in action:
 - When you're done, the server will make a call to Plaid and retrieve the user's identity information.
   - You will not receive any connected financial institutions. This is typical for Extended Autofill.
 
-To repeat the Extended Autofill test with the same number, set your template to require address, then enter 515-555-0017 instead. That test profile has no address, so it's never eligible for Layer.
+To repeat the Extended Autofill test with a number you can reuse, set your template to require address, then enter 515-555-0017. That test profile has no address, so it isn't eligible for Layer under that template.
 
 To see the fallback sign-up form, follow the Extended Autofill steps with "Collect financial accounts" set to **required**. Link reports `LAYER_AUTOFILL_NOT_AVAILABLE`, and the app shows its own sign-up form. You can also close Layer at any point.
 
