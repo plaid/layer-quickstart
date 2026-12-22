@@ -45,13 +45,13 @@ const BirthdayInputStep: React.FC<BirthdayInputStepProps> = ({
           id="dateOfBirth"
           value={dateOfBirth}
           onChange={(e) => onDateOfBirthChange(e.target.value)}
-          className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
           required
         />
       </div>
       <button
         type="submit"
-        className="w-full bg-blue-500 text-white py-3 px-4 rounded hover:bg-blue-600 text-lg"
+        className="w-full bg-minted-400 font-semibold text-sky-1000 py-3 px-4 rounded hover:bg-minted-450 text-lg"
       >
         Continue
       </button>

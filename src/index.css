@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+/* Plaid brand colors and fonts, matching the Quickstart. */
+@theme {
+  --font-sans: "Plaid Sans", Cern, Figtree, Helvetica, Arial, sans-serif;
+  --font-mono: Inconsolata, Consolas, Courier, monospace;
+
+  --color-minted-400: #42f0cd;
+  --color-minted-450: #10d1b7;
+  --color-sky-100: #e5fcff;
+  --color-sky-200: #ccf8ff;
+  --color-sky-700: #07578d;
+  --color-sky-1000: #00172e;
+}
