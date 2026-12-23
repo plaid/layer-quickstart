@@ -17,7 +17,7 @@ const DefaultSignUpForm: React.FC = () => {
             <input
               type="text"
               placeholder="John"
-              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
             />
           </div>
           <div>
@@ -27,7 +27,7 @@ const DefaultSignUpForm: React.FC = () => {
             <input
               type="text"
               placeholder="Doe"
-              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
             />
           </div>
         </div>
@@ -39,7 +39,7 @@ const DefaultSignUpForm: React.FC = () => {
           <input
             type="email"
             placeholder="john.doe@example.com"
-            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
           />
         </div>
 
@@ -50,7 +50,7 @@ const DefaultSignUpForm: React.FC = () => {
           <input
             type="text"
             placeholder="XXX-XX-XXXX"
-            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
           />
         </div>
 
@@ -61,7 +61,7 @@ const DefaultSignUpForm: React.FC = () => {
           <input
             type="text"
             placeholder="123 Main St"
-            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
           />
         </div>
 
@@ -72,7 +72,7 @@ const DefaultSignUpForm: React.FC = () => {
           <input
             type="text"
             placeholder="Apt 4B"
-            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
           />
         </div>
 
@@ -84,7 +84,7 @@ const DefaultSignUpForm: React.FC = () => {
             <input
               type="text"
               placeholder="New York"
-              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
             />
           </div>
           <div>
@@ -94,7 +94,7 @@ const DefaultSignUpForm: React.FC = () => {
             <input
               type="text"
               placeholder="NY"
-              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
             />
           </div>
         </div>
@@ -106,7 +106,7 @@ const DefaultSignUpForm: React.FC = () => {
           <input
             type="text"
             placeholder="10001"
-            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-sky-700"
           />
         </div>
 
@@ -117,7 +117,7 @@ const DefaultSignUpForm: React.FC = () => {
               "At this point, we'd just manually submit the form to the server."
             )
           }
-          className="w-full bg-blue-500 text-white py-3 px-4 rounded hover:bg-blue-600 text-lg"
+          className="w-full bg-minted-400 font-semibold text-sky-1000 py-3 px-4 rounded hover:bg-minted-450 text-lg"
         >
           Submit Information
         </button>

@@ -187,12 +187,12 @@ const Home: React.FC = () => {
             </h2>
             <button
               onClick={handleCreateAccountButtonClicked}
-              className="w-full bg-blue-500 text-white py-3 px-4 rounded hover:bg-blue-600 mb-4 text-lg"
+              className="w-full bg-minted-400 font-semibold text-sky-1000 py-3 px-4 rounded hover:bg-minted-450 mb-4 text-lg"
             >
               Create a new account
             </button>
             <div className="text-center text-sm text-gray-600">
-              <a href="#" className="hover:text-blue-500">
+              <a href="#" className="hover:text-sky-700">
                 Already have an account? Sign in here
               </a>
             </div>

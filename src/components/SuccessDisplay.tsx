@@ -88,7 +88,7 @@ const SuccessDisplay: React.FC<AccountSessionInfo> = ({
             {accountObjects.map((account, index) => (
               <div
                 key={index}
-                className="bg-blue-50 p-4 rounded-lg border border-blue-200"
+                className="bg-sky-100 p-4 rounded-lg border border-sky-200"
               >
                 <div className="flex justify-between items-center">
                   <div>
